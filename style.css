@@ -1,0 +1,411 @@
+/* COMMON */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    text-align: center;
+}
+
+nav {
+    background: #1e3a5f;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo img { width: 80px; }
+
+.site-name {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.menu a:hover { color: #ffd166; }
+
+
+/* HOME + ABOUT + CONTACT */
+
+.intro,
+.photos,
+.why-us { background: white; }
+
+.intro,
+.specialities,
+.photos,
+.home-about,
+.why-us,
+.about-page,
+.learning,
+.contact-page,
+.academic-page {
+    padding: 45px 20px;
+}
+
+.intro h1,
+.about-page h1,
+.contact-page h1,
+.academic-page h1,
+.specialities h2,
+.photos h2,
+.home-about h2,
+.why-us h2 {
+    color: #1e3a5f;
+}
+
+.intro h1,
+.about-page h1,
+.contact-page h1 {
+    font-size: 40px;
+}
+
+.intro p,
+.home-about p,
+.about-page p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.6;
+    color: #555;
+}
+
+.speciality-box,
+.photo-box,
+.why-box,
+.learning-content,
+.contact-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.speciality-box div,
+.why-box div {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.speciality-box h3,
+.why-box h3,
+.about-page h2 {
+    color: #3b82c4;
+}
+
+.photo-box img,
+.about-page img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background: #f4b400;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* ABOUT */
+
+.about-page {
+    background: white;
+    min-height: 500px;
+}
+
+.learning {
+    padding: 50px 20px;
+}
+
+.learning-intro,
+.learning-text p,
+.why-box p,
+.contact-page > p,
+.academic-page > p {
+    color: #555;
+}
+
+.learning-images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.learning-images img {
+    width: 300px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.learning-text {
+    max-width: 450px;
+    text-align: left;
+}
+
+.learning-text h2 { color: #1e3a5f; }
+
+
+/* LOGIN */
+
+.login-page {
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3a5f, #3b82c4);
+}
+
+.login-box,
+.contact-details,
+.contact-form,
+.student-info,
+.faculty-info,
+.academic-section {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.login-box {
+    width: 350px;
+    padding: 35px;
+}
+
+.login-box h1,
+.contact-details h2,
+.contact-form h2 {
+    color: #1e3a5f;
+}
+
+.login-box input,
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.role-selection {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px;
+}
+
+.login-box button,
+.contact-form button {
+    background: #f4b400;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* CONTACT */
+
+.contact-page,
+.academic-page {
+    min-height: 500px;
+}
+
+.contact-content { margin-top: 35px; }
+
+.contact-details,
+.contact-form {
+    width: 350px;
+    padding: 25px;
+}
+
+.contact-details p {
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* DASHBOARD */
+
+.dashboard-header {
+    height: 90px;
+    background: #1e3a5f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.dashboard-header h1 {
+    color: white;
+    font-size: 30px;
+}
+
+.dashboard-logo {
+    position: absolute;
+    left: 35px;
+}
+
+.dashboard-logo img { width: 110px; }
+
+.dashboard-container {
+    display: flex;
+    min-height: 600px;
+}
+
+.dashboard-menu {
+    width: 240px;
+    background: #16457a;
+    padding: 25px 15px;
+    flex-shrink: 0;
+    box-shadow: 2px 0 8px #ccc;
+}
+
+.dashboard-menu h2 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.dashboard-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin: 7px 0;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.dashboard-menu a:hover,
+.dashboard-menu .active {
+    background: #3b82c4;
+    transform: translateX(4px);
+}
+
+.dashboard-main {
+    flex: 1;
+    padding: 45px 50px;
+    text-align: left;
+    background: #f4f7fb;
+}
+
+.dashboard-main > h1 { color: #1e3a5f; }
+.dashboard-main > p { color: #555; }
+
+.student-info,
+.faculty-info {
+    padding: 25px;
+    max-width: 600px;
+    margin-top: 20px;
+    border-left: 5px solid #3b82c4;
+}
+
+.student-info h2,
+.faculty-info h2 {
+    color: #2474bd;
+    margin-top: 0;
+}
+
+.student-info p,
+.faculty-info p {
+    color: #555;
+    font-size: 17px;
+}
+
+.learning-message {
+    background: #e6f0ff;
+    color: #1763a6;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+
+/* FEEDBACK */
+
+.student-info form { margin-top: 15px; }
+
+.student-info form input,
+.student-info form textarea {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+.student-info form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.student-info form button {
+    background: #f4b400;
+    color: white;
+    border: 0;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.student-info form button:hover {
+    background: #d99d00;
+}
+
+
+/* ACADEMIC DETAILS */
+
+.academic-section {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: left;
+}
+
+.academic-section h2 { color: #3b82c4; }
+.academic-section p { color: #555; }
+
+.academic-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.academic-section th,
+.academic-section td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.academic-section th {
+    background: #1e3a5f;
+    color: white;
+}

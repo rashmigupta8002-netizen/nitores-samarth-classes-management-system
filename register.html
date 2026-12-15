@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Register - Nitore's Samarth Classes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        <img src="images/logo2.png" alt="Nitore's Samarth Classes">
+    </div>
+
+    <div class="site-name">
+        Nitore's Samarth Classes
+    </div>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+</nav>
+
+
+<section class="login-page">
+
+    <div class="login-box">
+
+        <h1>Register</h1>
+
+        <p>Create your account</p>
+
+        <form action="/register" method="POST">
+
+            <div class="role-selection">
+
+                <label>
+                    <input type="radio" name="role" value="student" checked>
+                    Student
+                </label>
+
+                <label>
+                    <input type="radio" name="role" value="faculty">
+                    Faculty
+                </label>
+
+            </div>
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="text"
+                name="class"
+                placeholder="Class"
+            >
+
+            <input
+                type="text"
+                name="userId"
+                placeholder="User ID"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Password"
+                required
+            >
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
